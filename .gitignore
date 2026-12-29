@@ -1,0 +1,25 @@
+# Environment & secrets
+.env
+.streamlit/secrets.toml
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Local runtime database & generated files (keep data/sample_survey.csv)
+data/publicpulse.db
+data/publicpulse.db-*
+data/uploads/
+data/reports/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
