@@ -17,8 +17,11 @@ matplotlib>=3.8.0
 seaborn>=0.13.0
 
 # NLP (optional heavy dependencies for pretrained Transformer sentiment)
-transformers>=4.40.0
-torch>=2.2.0
+# Commented out by default for smooth cloud deployment (Streamlit free tier memory/build limits).
+# PublicPulse automatically falls back to its built-in lexicon sentiment engine when these are absent.
+# Uncomment locally if you want Hugging Face Transformer inference:
+# transformers>=4.40.0
+# torch>=2.2.0
 
 # Database & ORM
 SQLAlchemy>=2.0.0
